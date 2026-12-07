@@ -39,7 +39,7 @@ with `promtool`, Python syntax, and a real Docker build of the sample app.
 ## License
 MIT — see [LICENSE](LICENSE).
 
+
 ## Dashboard
 
-
-
+![SLO Overview dashboard](docs/dashboard.png)
